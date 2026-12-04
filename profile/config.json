@@ -1,0 +1,132 @@
+{
+  "_note": "Edit anything here, then push. Only real, verified details belong here.",
+  "name": "Dilanthan Sounthararasa",
+  "username": "dilanthan-dev",
+  "roles": [
+    "Software Engineering Student",
+    "Junior Developer @ Aura InfoTech",
+    "3D Web / Three.js Builder",
+    "Next.js + R3F Developer"
+  ],
+  "college": "Ontario Tech University",
+  "college_years": "Software Engineering",
+  "location": "Ontario, Canada",
+  "learning": "",
+  "status": "building DevTrack",
+  "orbit": [
+    "nextdotjs",
+    "react",
+    "threedotjs",
+    "typescript",
+    "nodedotjs",
+    "tailwindcss",
+    "python",
+    "git"
+  ],
+  "stack": [
+    {
+      "title": "FRONTEND",
+      "color": "#FF8A3D",
+      "items": [
+        "html5",
+        "css",
+        "javascript",
+        "typescript",
+        "react",
+        "nextdotjs",
+        "threedotjs",
+        "tailwindcss"
+      ]
+    },
+    {
+      "title": "BACKEND & DATA",
+      "color": "#FFD45C",
+      "items": [
+        "nodedotjs",
+        "express",
+        "python",
+        "mysql"
+      ]
+    },
+    {
+      "title": "TOOLS & PLATFORMS",
+      "color": "#8FD694",
+      "items": [
+        "git",
+        "github",
+        "linux",
+        "vercel",
+        "figma",
+        "wordpress",
+        "ollama"
+      ]
+    }
+  ],
+  "chat": [
+    [
+      "hey! who are you?",
+      "Dilanthan — SWE student at Ontario Tech."
+    ],
+    [
+      "what do you do day to day?",
+      "Junior developer at Aura InfoTech."
+    ],
+    [
+      "what do you love building?",
+      "3D web experiences with Next.js, Three.js and R3F."
+    ],
+    [
+      "working on anything now?",
+      "DevTrack — a client & project tracker for agencies."
+    ]
+  ],
+  "projects": [
+    {
+      "name": "dilanthan-dev.github.io",
+      "desc": "Personal 3D portfolio built with Next.js, React Three Fiber and Three.js.",
+      "lang": "JavaScript",
+      "tech": [
+        "nextdotjs",
+        "react",
+        "threedotjs"
+      ],
+      "url": "https://github.com/dilanthan-dev/dilanthan-dev.github.io"
+    },
+    {
+      "name": "DevTrack-app",
+      "desc": "Web app for small web agencies: clients, projects, tasks, time logs and invoices in one MySQL database.",
+      "lang": "JavaScript",
+      "tech": [
+        "nodedotjs",
+        "express",
+        "mysql"
+      ],
+      "url": "https://github.com/dilanthan-dev/DevTrack-app"
+    },
+    {
+      "name": "DARK",
+      "desc": "My personal Jarvis-style AI assistant, built for my own PC. In progress.",
+      "lang": "",
+      "visibility": "Private",
+      "tech": [],
+      "url": "https://github.com/dilanthan-dev"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:dilanthan.sounthararasa@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/dilanthan-sounthararasa/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/dilanthan-dev"
+    }
+  ]
+}
